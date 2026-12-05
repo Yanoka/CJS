@@ -1,200 +1,147 @@
 # 🔥 LinkedIn — Yanoka Job Radar Roles
-*Last updated: 2026-12-05 02:51 UTC*
+*Last updated: 2026-12-05 08:04 UTC*
 
-**42 new role(s)** since last run · 42 total in last 1h
+**30 new role(s)** since last run · 31 total in last 1h
 
-### [Staff Research Associate II](https://www.linkedin.com/jobs/view/4496165063/) — The Lundquist Institute
-- 📍 **Location:** Torrance, CA
-- 💰 **Salary:** $30.00/hr - $30.00/hr
+### [German Language AI Evaluator – Google Workspace (Remote, NYC)](https://www.linkedin.com/jobs/view/4495258041/) — Alignerr
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $15.00/hr - $35.00/hr
 - 🕒 **Posted:** 2026-12-05
 
-### [Research Associate II](https://www.linkedin.com/jobs/view/4497591581/) — Hologic, Inc.
-- 📍 **Location:** San Diego, CA
-- 💰 **Salary:** $59,500 - $89,100
-- 🕒 **Posted:** 2026-12-05
-
-### [Materials Analyst, Microscopy (XSEM)](https://www.linkedin.com/jobs/view/4498829725/) — Eurofins | EAG Laboratories
-- 📍 **Location:** Milpitas, CA
-- 💰 **Salary:** $80,000.00/yr - $95,000.00/yr
-- 🕒 **Posted:** 2026-12-05
-
-### [Research Associate](https://www.linkedin.com/jobs/view/4497707026/) — Hologic, Inc.
-- 📍 **Location:** San Diego, CA
-- 💰 **Salary:** $59,500 - 89,100
-- 🕒 **Posted:** 2026-12-05
-
-### [Advanced R&D Technician](https://www.linkedin.com/jobs/view/4498829685/) — Beckman Coulter Life Sciences
-- 📍 **Location:** Greater Indianapolis
-- 🕒 **Posted:** 2026-12-05
-
-### [Laboratory Technician](https://www.linkedin.com/jobs/view/4497705099/) — VCA Animal Hospitals
-- 📍 **Location:** San Diego, CA
-- 💰 **Salary:** $25.50-$30.00 per hour
-- 🕒 **Posted:** 2026-12-05
-
-### [Lab Assistant (LIMS)](https://www.linkedin.com/jobs/view/4497592661/) — R&D Partners
-- 📍 **Location:** San Rafael, CA
-- 💰 **Salary:** $32.65/hr - $36.05/hr
-- 🕒 **Posted:** 2026-12-05
-
-### [Biomedical Project Manager](https://www.linkedin.com/jobs/view/4491328706/) — Triune Infomatics Inc
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-05
-
-### [Data Analyst - Fleet, Mobility, or related industry](https://www.linkedin.com/jobs/view/4498847714/) — Motion Recruitment
-- 📍 **Location:** Foster City, CA
-- 💰 **Salary:** $60.00/hr - $65.00/hr
-- 🕒 **Posted:** 2026-12-05
-
-### [AI Engineer | Data Science](https://www.linkedin.com/jobs/view/4497584085/) — SURON
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-04
-
-### [Software Engineer AI Trainer](https://www.linkedin.com/jobs/view/4498804866/) — Huxley
+### [Senior Operations Research and Data Analyst (Remote)](https://www.linkedin.com/jobs/view/4498868217/) — GovCIO
 - 📍 **Location:** United States
-- 💰 **Salary:** $100,000.00/yr - $150,000.00/yr
-- 🕒 **Posted:** 2026-12-04
+- 💰 **Salary:** USD $120,000.00 - USD $130,000.00 /Yr
+- 🕒 **Posted:** 2026-12-05
 
-### [CAD Library & PLM Engineer](https://www.linkedin.com/jobs/view/4496142538/) — HireArt
-- 📍 **Location:** Foster City, CA
-- 🕒 **Posted:** 2026-12-04
+### [Bioinformatics Specialist | Laboratory of Genetically Encoded Small Molecules](https://www.linkedin.com/jobs/view/4498854494/) — The Rockefeller University
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-05
 
-### [Thermal Fluids Postdoctoral Research Associate](https://www.linkedin.com/jobs/view/4496138642/) — Idaho National Laboratory
-- 📍 **Location:** Idaho Falls, ID
-- 🕒 **Posted:** 2026-12-04
+### [Senior Graph Engineer (Python)](https://www.linkedin.com/jobs/view/4498853623/) — Noxx
+- 📍 **Location:** Palo Alto, CA
+- 💰 **Salary:** $170K - $200K USD
+- 🕒 **Posted:** 2026-12-05
 
-### [Sr. Bioinformatics Scientist](https://www.linkedin.com/jobs/view/4498813949/) — Illumina
-- 📍 **Location:** San Diego, CA
-- 💰 **Salary:** $129,400 - $194,000
-- 🕒 **Posted:** 2026-12-04
+### [Senior Graph Engineer (Python)](https://www.linkedin.com/jobs/view/4498862619/) — Noxx
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $170K - $200K USD
+- 🕒 **Posted:** 2026-12-05
 
-### [Senior Bioinformatics Scientist -- DNA/RNA Secondary Analysis Algorithms](https://www.linkedin.com/jobs/view/4498832005/) — Illumina
-- 📍 **Location:** San Diego, CA
-- 💰 **Salary:** $129,400 - $194,000
-- 🕒 **Posted:** 2026-12-04
-
-### [Research Assistant Sr. Lasker Lab](https://www.linkedin.com/jobs/view/4498817768/) — Scripps Research
-- 📍 **Location:** San Diego, CA
-- 💰 **Salary:** $81,000 to $100,000 per year
-- 🕒 **Posted:** 2026-12-04
-
-### [Senior Azure Solutions Architect – .NET, Python & AI - REMOTE](https://www.linkedin.com/jobs/view/4498812668/) — Sligo Software Solutions Inc.
-- 📍 **Location:** Los Angeles, CA
-- 💰 **Salary:** $80.00/hr - $85.00/hr
-- 🕒 **Posted:** 2026-12-04
-
-### [Research Assistant Professor](https://www.linkedin.com/jobs/view/4498814644/) — Oregon Health & Science University
-- 📍 **Location:** Portland, Oregon Metropolitan Area
-- 🕒 **Posted:** 2026-12-04
-
-### [Scientist – Microscopy](https://www.linkedin.com/jobs/view/4497581468/) — Merge Labs
-- 📍 **Location:** Brisbane, CA
-- 💰 **Salary:** $135,000.00/yr - $235,000.00/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Data Analyst, Service Innovation](https://www.linkedin.com/jobs/view/4498831141/) — Johnson & Johnson MedTech
-- 📍 **Location:** Santa Clara, CA
-- 💰 **Salary:** $76,000.00 - $123,050.00
-- 🕒 **Posted:** 2026-12-04
-
-### [Senior Manager, Data Science & Analytics](https://www.linkedin.com/jobs/view/4496147343/) — eBay
+### [Senior Graph Engineer (Python)](https://www.linkedin.com/jobs/view/4498872207/) — Noxx
 - 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $170,400 - $227,500
-- 🕒 **Posted:** 2026-12-04
+- 💰 **Salary:** $170K - $200K USD
+- 🕒 **Posted:** 2026-12-05
 
-### [Decision Analytics Consultant - Life Sciences Forecasting & Advanced Analytics](https://www.linkedin.com/jobs/view/4496153121/) — ZS
-- 📍 **Location:** South San Francisco, CA
-- 🕒 **Posted:** 2026-12-04
+### [Cad Design Engineer](https://www.linkedin.com/jobs/view/4497720033/) — Actalent
+- 📍 **Location:** Torrance, CA
+- 💰 **Salary:** $60.00/hr - $75.00/hr
+- 🕒 **Posted:** 2026-12-05
 
-### [Full Stack Python Data Applications Developer](https://www.linkedin.com/jobs/view/4497585474/) — SAIC
+### [Full Stack Python Data Applications Developer](https://www.linkedin.com/jobs/view/4498852857/) — SAIC
 - 📍 **Location:** Washington, DC
 - 💰 **Salary:** $120,001 - $160,000
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-05
 
-### [Research Associate III (COA - Patient Centered Research)](https://www.linkedin.com/jobs/view/4496145696/) — Thermo Fisher Scientific
-- 📍 **Location:** California, United States
-- 🕒 **Posted:** 2026-12-04
+### [Full Stack Python Data Applications Developer](https://www.linkedin.com/jobs/view/4498852863/) — SAIC
+- 📍 **Location:** New York, United States
+- 💰 **Salary:** $120,001 - $160,000
+- 🕒 **Posted:** 2026-12-05
 
-### [Research Data Analyst II](https://www.linkedin.com/jobs/view/4498844145/) — University of California, San Francisco
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-04
+### [Full Stack Python Data Applications Developer](https://www.linkedin.com/jobs/view/4498855812/) — SAIC
+- 📍 **Location:** Alabama, United States
+- 💰 **Salary:** $120,001 - $160,000
+- 🕒 **Posted:** 2026-12-05
 
-### [Software Engineer AI Trainer](https://www.linkedin.com/jobs/view/4498805861/) — Huxley
-- 📍 **Location:** United States
-- 💰 **Salary:** $100,000.00/yr - $150,000.00/yr
-- 🕒 **Posted:** 2026-12-04
+### [Full Stack Python Data Applications Developer](https://www.linkedin.com/jobs/view/4498868542/) — SAIC
+- 📍 **Location:** Texas, United States
+- 💰 **Salary:** $120,001 - $160,000
+- 🕒 **Posted:** 2026-12-05
 
-### [Research Assistant/Associate Professor](https://www.linkedin.com/jobs/view/4497350242/) — University of Nebraska-Lincoln
-- 📍 **Location:** Lincoln, Nebraska Metropolitan Area
-- 🕒 **Posted:** 2026-12-04
-
-### [Lab Technician/Chemical (Day)](https://www.linkedin.com/jobs/view/4497583494/) — Sanmina
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Bioconjugation Lab Technician](https://www.linkedin.com/jobs/view/4498813919/) — Eli Lilly and Company
-- 📍 **Location:** Indianapolis, IN
-- 💰 **Salary:** $18.02 - $35.43
-- 🕒 **Posted:** 2026-12-04
-
-### [Medical Lab Technician](https://www.linkedin.com/jobs/view/4496134901/) — Willis Knighton Health
-- 📍 **Location:** Louisiana, United States
-- 🕒 **Posted:** 2026-12-04
-
-### [Research Associate - Orringer Lab](https://www.linkedin.com/jobs/view/4497574971/) — NYU Langone Health
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $47,033.89 - $50,000.00 Annually
-- 🕒 **Posted:** 2026-12-04
-
-### [LAB ASSISTANT](https://www.linkedin.com/jobs/view/4497588231/) — CommonSpirit Health
-- 📍 **Location:** San Luis Obispo, CA
-- 💰 **Salary:** $27.71 - $33.13 /hour
-- 🕒 **Posted:** 2026-12-04
-
-### [Senior Research Associate](https://www.linkedin.com/jobs/view/4498839317/) — Grifols
-- 📍 **Location:** San Carlos, CA
-- 💰 **Salary:** $88,268 to $98,000 per year
-- 🕒 **Posted:** 2026-12-04
-
-### [Laboratory Technician I](https://www.linkedin.com/jobs/view/4497598136/) — GT's Living Foods
-- 📍 **Location:** Vernon, CA
-- 💰 **Salary:** $18.00/hr - $21.00/hr
-- 🕒 **Posted:** 2026-12-04
-
-### [Senior Research Associate](https://www.linkedin.com/jobs/view/4498839215/) — Grifols
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $88,268 to $98,000 per year
-- 🕒 **Posted:** 2026-12-04
-
-### [Laboratory Assistant](https://www.linkedin.com/jobs/view/4497572976/) — CommonSpirit Health
-- 📍 **Location:** San Bernardino, CA
-- 💰 **Salary:** $27.71 - $33.13 /hour
-- 🕒 **Posted:** 2026-12-04
-
-### [Certified Phlebotomy Technician Lab Assistant II](https://www.linkedin.com/jobs/view/4497594323/) — Sutter Health
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $34.55 to $48.36
-- 🕒 **Posted:** 2026-12-04
-
-### [Hardware Lab Technician](https://www.linkedin.com/jobs/view/4497585624/) — Insight Global
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $35.00/hr - $45.00/hr
-- 🕒 **Posted:** 2026-12-04
-
-### [Laboratory Assistant 1](https://www.linkedin.com/jobs/view/4498825885/) — UC Davis Health
+### [Laboratory Assistant 1](https://www.linkedin.com/jobs/view/4497598932/) — University of California, Davis
 - 📍 **Location:** Sacramento, CA
 - 💰 **Salary:** $27.04 - $32.31
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-05
 
-### [Research Assistant, Technology Policy Studies](https://www.linkedin.com/jobs/view/4496149459/) — American Enterprise Institute
-- 📍 **Location:** District of Columbia, United States
-- 💰 **Salary:** $50,000–$54,000
-- 🕒 **Posted:** 2026-12-04
+### [Research Associate II - Microbiome Program](https://www.linkedin.com/jobs/view/4496258347/) — City of Hope
+- 📍 **Location:** Duarte, CA
+- 💰 **Salary:** $35.00/hr - $54.00/hr
+- 🕒 **Posted:** 2026-12-05
 
-### [Lab Assistant](https://www.linkedin.com/jobs/view/4498843231/) — GForce Life Sciences
-- 📍 **Location:** San Rafael, CA
-- 🕒 **Posted:** 2026-12-04
+### [Research Assistant | Laboratory of Mammalian Cell Biology and Development](https://www.linkedin.com/jobs/view/4498866255/) — The Rockefeller University
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-05
 
-### [Senior Clinical Research Associate (Contract)](https://www.linkedin.com/jobs/view/4498834448/) — ProPharma
+### [Research Associate II - RNA-based Therapies](https://www.linkedin.com/jobs/view/4496249707/) — City of Hope
+- 📍 **Location:** Duarte, CA
+- 💰 **Salary:** $35.00/hr - $54.00/hr
+- 🕒 **Posted:** 2026-12-05
+
+### [Python Developer - WFH](https://www.linkedin.com/jobs/view/4498855953/) — Torentify
 - 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-05
+
+### [Sr Software Engineer, Backend Python](https://www.linkedin.com/jobs/view/4497708795/) — Venmo
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $130,500.00 - $193,600.00 Annually
+- 🕒 **Posted:** 2026-12-05
+
+### [Subject Matter Expert Domain Expert - MENA](https://www.linkedin.com/jobs/view/4472987973/) — Dataminr
+- 📍 **Location:** United States
+- 💰 **Salary:** $80,000 - $117,000
+- 🕒 **Posted:** 2026-12-05
+
+### [Research Technician](https://www.linkedin.com/jobs/view/4497716446/) — EMD Electronics
+- 📍 **Location:** Carlsbad, CA
+- 💰 **Salary:** $26-$41 per hour
+- 🕒 **Posted:** 2026-12-05
+
+### [Lab Assistant](https://www.linkedin.com/jobs/view/4497716253/) — Labcorp
+- 📍 **Location:** Indianapolis, IN
+- 🕒 **Posted:** 2026-12-05
+
+### [Staff Research Associate 1/2 - Neurological Surgery](https://www.linkedin.com/jobs/view/4498123085/) — University of California, San Francisco
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Laboratory Assistant 1](https://www.linkedin.com/jobs/view/4497716384/) — University of California, Riverside
+- 📍 **Location:** Riverside County, CA
+- 💰 **Salary:** $27.04 - $32.31 per hour
+- 🕒 **Posted:** 2026-12-05
+
+### [Clinical Lab Scientist](https://www.linkedin.com/jobs/view/4497725233/) — UCSF Health
+- 📍 **Location:** South San Francisco, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Clinical Laboratory Scientist, Full Time, Variable Shift](https://www.linkedin.com/jobs/view/4498866682/) — Adventist Health
+- 📍 **Location:** Ukiah, CA
+- 💰 **Salary:** $51.09 to $70.07
+- 🕒 **Posted:** 2026-12-05
+
+### [Clinical Lab Scientist III, Point of Care Testing - FT - Day](https://www.linkedin.com/jobs/view/4497729174/) — Cedars-Sinai
+- 📍 **Location:** Los Angeles, CA
+- 💰 **Salary:** $52.55/hr - $84.08/hr
+- 🕒 **Posted:** 2026-12-05
+
+### [Certified Phlebotomy Technician Lab Assistant II](https://www.linkedin.com/jobs/view/4497710906/) — Sutter Health
+- 📍 **Location:** Burlingame, CA
+- 💰 **Salary:** $34.55 to $48.36
+- 🕒 **Posted:** 2026-12-05
+
+### [Materials Analyst, Microscopy (XSEM)](https://www.linkedin.com/jobs/view/4497708967/) — Eurofins
+- 📍 **Location:** Milpitas, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Research Technician I](https://www.linkedin.com/jobs/view/4498881295/) — Weill Cornell Medicine
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $23.52 - $26.10
+- 🕒 **Posted:** 2026-12-05
+
+### [Senior Laboratory Assistant - Clinical Laboratory](https://www.linkedin.com/jobs/view/4498871969/) — Providence
+- 📍 **Location:** Fullerton, CA
+- 💰 **Salary:** $25.00/hr - $37.98/hr
+- 🕒 **Posted:** 2026-12-05
+
+### [Supervisor Clinical Laboratory](https://www.linkedin.com/jobs/view/4498875408/) — Providence
+- 📍 **Location:** Los Angeles, CA
+- 💰 **Salary:** $69.85/hr - $110.28/hr
+- 🕒 **Posted:** 2026-12-05
