@@ -1,5 +1,5 @@
 # ☕ HiringCafe — Yanoka Job Radar Roles
-*Last updated: 2026-12-06 12:49 UTC*
+*Last updated: 2026-12-07 02:08 UTC*
 
 **0 new role(s)** since last run · 0 total in last 30d
 
