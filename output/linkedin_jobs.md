@@ -1,159 +1,127 @@
 # 🔥 LinkedIn — Yanoka Job Radar Roles
-*Last updated: 2026-12-07 08:53 UTC*
+*Last updated: 2026-12-09 06:54 UTC*
 
-**37 new role(s)** since last run · 37 total in last 1h
+**28 new role(s)** since last run · 28 total in last 1h
 
-### [Subject Matter Expert Domain Expert - MENA](https://www.linkedin.com/jobs/view/4472987973/) — Dataminr
-- 📍 **Location:** United States
-- 💰 **Salary:** $80,000 - $117,000
-- 🕒 **Posted:** 2026-12-07
+### [Mechanical CAD Designer Catia](https://www.linkedin.com/jobs/view/4499068909/) — Envision Technology Solutions
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4498057218/) — Turing
-- 📍 **Location:** Austin, Texas Metropolitan Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4498048613/) — Turing
-- 📍 **Location:** Washington DC-Baltimore Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Biology Expert (Masters/PhDs)](https://www.linkedin.com/jobs/view/4498997991/) — Alignerr
-- 📍 **Location:** United States
-- 💰 **Salary:** $20.00/hr - $120.00/hr
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Senior Python Engineer](https://www.linkedin.com/jobs/view/4498056485/) — Turing
-- 📍 **Location:** Austin, Texas Metropolitan Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Senior Python Engineer](https://www.linkedin.com/jobs/view/4498050632/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Senior 3D CAD Records and Data Analyst](https://www.linkedin.com/jobs/view/4498067217/) — PG&E, LLC
-- 📍 **Location:** San Ramon, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Senior 3D CAD Records and Data Analyst](https://www.linkedin.com/jobs/view/4498065306/) — PG&E, LLC
-- 📍 **Location:** Pleasanton, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Software Engineer - Python/Typescript](https://www.linkedin.com/jobs/view/4498061581/) — Turing
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Software Engineer - Python/Typescript](https://www.linkedin.com/jobs/view/4498069217/) — Turing
-- 📍 **Location:** New York, United States
-- 🕒 **Posted:** 2026-12-07
-
-### [Expert 3D CAD Records and Data Analyst](https://www.linkedin.com/jobs/view/4498059579/) — PG&E, LLC
-- 📍 **Location:** Pleasanton, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Software Engineer - Python/Typescript](https://www.linkedin.com/jobs/view/4498060599/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Python/Typescript Engineer](https://www.linkedin.com/jobs/view/4498072226/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Python/Typescript Engineer](https://www.linkedin.com/jobs/view/4498060545/) — Turing
-- 📍 **Location:** Austin, Texas Metropolitan Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Software Engineer - Python/Typescript](https://www.linkedin.com/jobs/view/4498054865/) — Turing
-- 📍 **Location:** Austin, Texas Metropolitan Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Principal Data Scientist (AI-ML Data Science - ADEM)](https://www.linkedin.com/jobs/view/4496428538/) — Palo Alto Networks
-- 📍 **Location:** Santa Clara, CA
-- 💰 **Salary:** $153,000.00 - $247,500.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Principal Python Engineer - ML Infrastructure](https://www.linkedin.com/jobs/view/4499211690/) — Alignerr
+### [Data Analyst I - Population Health Science & Policy Research (On Site)](https://www.linkedin.com/jobs/view/4500203454/) — Mount Sinai Morningside
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $50.00/hr - $75.00/hr
-- 🕒 **Posted:** 2026-12-07
+- 💰 **Salary:** $66482.07 - $74250 Annually
+- 🕒 **Posted:** 2026-12-09
 
-### [Python Insfrastructure Engineer - Model Evaluation](https://www.linkedin.com/jobs/view/4499205795/) — Alignerr
+### [Data Science & Advanced Analytics](https://www.linkedin.com/jobs/view/4419376244/) — East West Bank
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $50.00/hr - $75.00/hr
-- 🕒 **Posted:** 2026-12-07
+- 🕒 **Posted:** 2026-12-09
 
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4492552690/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-07
+### [Business Data Analyst](https://www.linkedin.com/jobs/view/4499079551/) — Westhafen Consulting
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-09
 
-### [Genomic Data Curation Expert – PhD Subject Matter Expert](https://www.linkedin.com/jobs/view/4499224140/) — MyRemoteTeam Inc
+### [Biological Data Analyst (PhD)](https://www.linkedin.com/jobs/view/4499069065/) — Cobalt
 - 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-07
+- 🕒 **Posted:** 2026-12-09
 
-### [Expert Customer Data Analyst](https://www.linkedin.com/jobs/view/4498054752/) — PG&E, LLC
-- 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Full Stack Developer - Python/Typescript](https://www.linkedin.com/jobs/view/4498069177/) — Turing
-- 📍 **Location:** Austin, Texas Metropolitan Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Senior Python Engineer](https://www.linkedin.com/jobs/view/4498059336/) — Turing
-- 📍 **Location:** New York, United States
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Full Stack Developer - Python/Typescript](https://www.linkedin.com/jobs/view/4498072170/) — Turing
+### [Independent Professional & Solopreneur (Domain Expert)](https://www.linkedin.com/jobs/view/4499074919/) — Jobgether
 - 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-07
+- 💰 **Salary:** $40 to $120 per hour
+- 🕒 **Posted:** 2026-12-09
 
-### [Remote Senior Python Engineer](https://www.linkedin.com/jobs/view/4498058411/) — Turing
+### [Life Sciences Research Scientist (PhD)](https://www.linkedin.com/jobs/view/4499057620/) — Cobalt
 - 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-07
+- 🕒 **Posted:** 2026-12-09
 
-### [Remote Full Stack Developer - Python/Typescript](https://www.linkedin.com/jobs/view/4498067256/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-07
+### [Data Analyst (Remote)](https://www.linkedin.com/jobs/view/4497908295/) — TalentHop
+- 📍 **Location:** United States
+- 💰 **Salary:** $42,863.00/yr - $52,986.00/yr
+- 🕒 **Posted:** 2026-12-09
 
-### [Remote Full Stack Developer - Python/Typescript](https://www.linkedin.com/jobs/view/4498056787/) — Turing
+### [Data Scientist, Life Sciences (PhD)](https://www.linkedin.com/jobs/view/4499056615/) — Cobalt
+- 📍 **Location:** United States
+- 🕒 **Posted:** 2026-12-09
+
+### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4499300259/) — Turing
 - 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-07
+- 🕒 **Posted:** 2026-12-09
 
-### [Remote Python/Typescript Engineer](https://www.linkedin.com/jobs/view/4498068285/) — Turing
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-07
+### [Remote Senior Python Engineer](https://www.linkedin.com/jobs/view/4499087854/) — Turing
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-09
 
-### [Part-Time Staff: Science Laboratory Assistant](https://www.linkedin.com/jobs/view/4499212909/) — Metropolitan Community College-Kansas City
-- 📍 **Location:** Kansas City, MO
-- 🕒 **Posted:** 2026-12-07
+### [Lab Technician/Chemical (Day)](https://www.linkedin.com/jobs/view/4497713052/) — Sanmina
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Life Science Summer Analyst (2027)](https://www.linkedin.com/jobs/view/4498082109/) — DeciBio
+### [Senior Account Executive - Healthcare & Life Sciences](https://www.linkedin.com/jobs/view/4500225285/) — Lambda
+- 📍 **Location:** San Jose, CA
+- 💰 **Salary:** $118,000.00/yr - $153,000.00/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Assistant Professor (Tenure Track): Broad Area - Data Science (HDSI)](https://www.linkedin.com/jobs/view/4500223423/) — UC San Diego Academic Jobs
+- 📍 **Location:** San Diego, CA
+- 💰 **Salary:** $148,000-$168,000
+- 🕒 **Posted:** 2026-12-09
+
+### [Research Counsel, Bio & Life Sciences](https://www.linkedin.com/jobs/view/4499097449/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $265,000—$335,000 USD
+- 🕒 **Posted:** 2026-12-09
+
+### [Remote Python/Typescript Full Stack Engineer](https://www.linkedin.com/jobs/view/4499305546/) — Turing
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-09
+
+### [Remote Full Stack Developer - Python/Typescript](https://www.linkedin.com/jobs/view/4499301748/) — Turing
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-09
+
+### [Research Associate I - Immunology - Vujkovic-Cvijin Lab](https://www.linkedin.com/jobs/view/4497914559/) — Cedars-Sinai
 - 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-07
+- 💰 **Salary:** $25.00/hr - $30.46/hr
+- 🕒 **Posted:** 2026-12-09
 
-### [Senior Research Associate, HEOR Evidence Dissemination](https://www.linkedin.com/jobs/view/4498089150/) — Jobgether
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-07
-
-### [Python Developer | $80–$150/hr](https://www.linkedin.com/jobs/view/4498066771/) — Codefeast
-- 📍 **Location:** United States
-- 💰 **Salary:** $80–$150/hr
-- 🕒 **Posted:** 2026-12-07
-
-### [Data Analyst - Remote](https://www.linkedin.com/jobs/view/4499223319/) — Torentify
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-07
-
-### [Data Analyst](https://www.linkedin.com/jobs/view/4499226262/) — Zetheta Algorithms Private Limited
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-07
-
-### [Remote Biology Expert (PhD)](https://www.linkedin.com/jobs/view/4498080752/) — Turing
+### [Remote Python/Typescript Engineer](https://www.linkedin.com/jobs/view/4499310438/) — Turing
 - 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-07
+- 🕒 **Posted:** 2026-12-09
 
-### [Expert Customer Data Analyst](https://www.linkedin.com/jobs/view/4496429684/) — SoTalent
-- 📍 **Location:** Oakland, CA
-- 💰 **Salary:** $126,000 - $200,000
-- 🕒 **Posted:** 2026-12-07
+### [Staff Research Associate 1](https://www.linkedin.com/jobs/view/4500237116/) — UCLA
+- 📍 **Location:** Los Angeles, CA
+- 💰 **Salary:** $30.12/hr - $35.92/hr
+- 🕒 **Posted:** 2026-12-09
 
-### [Civil Engineer](https://www.linkedin.com/jobs/view/4496443212/) — SAN LUIS & DELTA-MENDOTA WATER AUTHORITY
-- 📍 **Location:** Tracy, CA
-- 🕒 **Posted:** 2026-12-07
+### [Remote Software Engineer - Python/Typescript](https://www.linkedin.com/jobs/view/4499317061/) — Turing
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-09
+
+### [Pharmaceutical Lab Technician, Sacramento, CA](https://www.linkedin.com/jobs/view/4497910599/) — Siemens Healthineers
+- 📍 **Location:** Sacramento, CA
+- 💰 **Salary:** $45,340 - $62,337
+- 🕒 **Posted:** 2026-12-09
+
+### [Certified Phlebotomy Technician (CPT) Laboratory Assistant II](https://www.linkedin.com/jobs/view/4499306629/) — Sutter Health
+- 📍 **Location:** Roseville, CA
+- 💰 **Salary:** $32.18 to $45.04
+- 🕒 **Posted:** 2026-12-09
+
+### [Experienced Clinical Research Associate (CRA II / SR CRA I / SR CRA II) - US West - FSO](https://www.linkedin.com/jobs/view/4497922270/) — Thermo Fisher Scientific
+- 📍 **Location:** California, United States
+- 💰 **Salary:** $80,700.00–$134,500.00
+- 🕒 **Posted:** 2026-12-09
+
+### [Lab Assistant](https://www.linkedin.com/jobs/view/4497491767/) — St. Francis Medical Center
+- 📍 **Location:** Lynwood, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Biomedical Engineer (Clinical Specialist)](https://www.linkedin.com/jobs/view/4500240095/) — Brainlab
+- 📍 **Location:** Newport Beach, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Remote Biology Expert (PhD)](https://www.linkedin.com/jobs/view/4499099918/) — Turing
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-09
+
+### [Engineering Designer – Mechanical Design & CAD Drafting](https://www.linkedin.com/jobs/view/4497914768/) — ADCO Manufacturing
+- 📍 **Location:** Sanger, CA
+- 🕒 **Posted:** 2026-12-09
