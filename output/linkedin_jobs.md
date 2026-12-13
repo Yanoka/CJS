@@ -1,104 +1,43 @@
 # 🔥 LinkedIn — Yanoka Job Radar Roles
-*Last updated: 2026-12-12 12:23 UTC*
+*Last updated: 2026-12-13 10:22 UTC*
 
-**21 new role(s)** since last run · 21 total in last 1h
+**8 new role(s)** since last run · 8 total in last 1h
 
-### [Data Analyst II](https://www.linkedin.com/jobs/view/4500124683/) — Superworq
-- 📍 **Location:** United States
-- 💰 **Salary:** $75,300 - $135,400 per year
-- 🕒 **Posted:** 2026-12-12
+### [Associate, Data Science](https://www.linkedin.com/jobs/view/4460437095/) — Horizon Media
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $100,000.00 - $120,000.00
+- 🕒 **Posted:** 2026-12-13
 
-### [CAD & Engineering Infrastructure Lead](https://www.linkedin.com/jobs/view/4499544307/) — Auradine
-- 📍 **Location:** Santa Clara, CA
-- 💰 **Salary:** $200,000 - $500,000
-- 🕒 **Posted:** 2026-12-12
+### [Clinical Lab Supervisor - Core Lab](https://www.linkedin.com/jobs/view/4501751847/) — Saint Agnes Medical Center
+- 📍 **Location:** Fresno, CA
+- 💰 **Salary:** $55.28 - $82.94
+- 🕒 **Posted:** 2026-12-13
 
-### [Backend Python Engineer](https://www.linkedin.com/jobs/view/4499527923/) — Globaldev Group
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-12
+### [Clinical Lab Supervisor - Core Lab](https://www.linkedin.com/jobs/view/4501766437/) — Trinity Health
+- 📍 **Location:** Fresno, CA
+- 💰 **Salary:** $55.28 - $82.94
+- 🕒 **Posted:** 2026-12-13
 
-### [Lab Technician- Microsections](https://www.linkedin.com/jobs/view/4499534806/) — Summit Interconnect
-- 📍 **Location:** San Benito County, CA
-- 💰 **Salary:** $20.00 - $24.00
-- 🕒 **Posted:** 2026-12-12
-
-### [Remote Contract Opportunity - Research Assistant Services](https://www.linkedin.com/jobs/view/4499547343/) — The Center for Outcomes Based Contracting
-- 📍 **Location:** Utah County, UT
+### [Remote Contract Opportunity - Research Assistant Services](https://www.linkedin.com/jobs/view/4499597392/) — The Center for Outcomes Based Contracting
+- 📍 **Location:** San Bernardino, CA
 - 💰 **Salary:** $35.00 - $40.00 per hour
-- 🕒 **Posted:** 2026-12-12
+- 🕒 **Posted:** 2026-12-13
 
-### [Sr Principal Technical Program Manager, CAD Engineering and AI Initiatives](https://www.linkedin.com/jobs/view/4484510154/) — Micron Technology
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $186,000.00 - $346,000.00
-- 🕒 **Posted:** 2026-12-12
+### [Data Analyst - 100 % Remote](https://www.linkedin.com/jobs/view/4501768441/) — Torentify
+- 📍 **Location:** United States
+- 🕒 **Posted:** 2026-12-13
 
-### [Salesforce Life Sciences Cloud Consultant](https://www.linkedin.com/jobs/view/4467175731/) — Deloitte
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $86,000 - $170,000
-- 🕒 **Posted:** 2026-12-12
+### [Lab Technician](https://www.linkedin.com/jobs/view/4500917091/) — Xtalks
+- 📍 **Location:** Ontario, CA
+- 💰 **Salary:** $21-$23 per hour
+- 🕒 **Posted:** 2026-12-13
 
-### [Chemical Lab Technician](https://www.linkedin.com/jobs/view/4429622060/) — TSMC
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-12
+### [Clinical Laboratory Scientist](https://www.linkedin.com/jobs/view/4499593676/) — Jobot
+- 📍 **Location:** Shafter, CA
+- 💰 **Salary:** $40.00/hr - $60.00/hr
+- 🕒 **Posted:** 2026-12-13
 
-### [Clinical Lab Tech I](https://www.linkedin.com/jobs/view/4492853499/) — Sutter Health
-- 📍 **Location:** Antioch, CA
-- 💰 **Salary:** $36.03 to $45.25
-- 🕒 **Posted:** 2026-12-12
-
-### [Clinical Lab Scientist Generalist](https://www.linkedin.com/jobs/view/4485110680/) — Sutter Health
-- 📍 **Location:** Oakland, CA
-- 💰 **Salary:** $66.36 to $82.88
-- 🕒 **Posted:** 2026-12-12
-
-### [Head of Sales Data Science & Analytics](https://www.linkedin.com/jobs/view/4465864963/) — Gusto
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $245,000 - $310,000
-- 🕒 **Posted:** 2026-12-12
-
-### [Solutions Architect - Healthcare/Life Sciences Team (HLS)](https://www.linkedin.com/jobs/view/4318956038/) — Databricks
-- 📍 **Location:** California, United States
-- 💰 **Salary:** $180,000—$247,500 USD
-- 🕒 **Posted:** 2026-12-12
-
-### [Life Sciences Sales Ops Manager](https://www.linkedin.com/jobs/view/4475754763/) — Deloitte
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $135,000 - $265,000
-- 🕒 **Posted:** 2026-12-12
-
-### [Network Strategy Analytics Data Analyst III](https://www.linkedin.com/jobs/view/4490151347/) — L.A. Care Health Plan
+### [Data Science and Analytics_04](https://www.linkedin.com/jobs/view/4440294300/) — OMD
 - 📍 **Location:** Los Angeles, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [BU Data Analyst II](https://www.linkedin.com/jobs/view/4467458006/) — SchoolsFirst Federal Credit Union
-- 📍 **Location:** Tustin, CA
-- 💰 **Salary:** $78,419.00 - $117,628.00
-- 🕒 **Posted:** 2026-12-12
-
-### [Clinical Lab Technician - Esoterix - Entry level, will train!](https://www.linkedin.com/jobs/view/4501706362/) — Labcorp
-- 📍 **Location:** Calabasas, CA
-- 💰 **Salary:** $24.00- $30.00 per hour
-- 🕒 **Posted:** 2026-12-12
-
-### [Sr. Service Lab Technician II](https://www.linkedin.com/jobs/view/4431273995/) — Rivian
-- 📍 **Location:** Hayward, CA
-- 💰 **Salary:** $36.20 to $47.97
-- 🕒 **Posted:** 2026-12-12
-
-### [Senior Mechanical R&D Technician](https://www.linkedin.com/jobs/view/4387711391/) — Mainspring Energy
-- 📍 **Location:** Menlo Park, CA
-- 💰 **Salary:** $38.00/hr - $53.00/hr
-- 🕒 **Posted:** 2026-12-12
-
-### [Clinical Laboratory Scientist (CLS III)](https://www.linkedin.com/jobs/view/4476763860/) — Huntington Beach Hospital
-- 📍 **Location:** Huntington Beach, CA
-- 💰 **Salary:** $37.25 to $53.83
-- 🕒 **Posted:** 2026-12-12
-
-### [Lab Assistant](https://www.linkedin.com/jobs/view/4477466770/) — St. Francis Medical Center
-- 📍 **Location:** Lynwood, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Automation Technician](https://www.linkedin.com/jobs/view/4483430015/) — Bonduelle Americas
-- 📍 **Location:** Irwindale, CA
-- 🕒 **Posted:** 2026-12-12
+- 💰 **Salary:** $70,500.00-$75,000.00
+- 🕒 **Posted:** 2026-12-13
