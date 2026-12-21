@@ -1,8 +1,16 @@
 # 🔥 LinkedIn — Yanoka Job Radar Roles
-*Last updated: 2026-12-20 20:35 UTC*
+*Last updated: 2026-12-21 01:29 UTC*
 
-**1 new role(s)** since last run · 1 total in last 1h
+**3 new role(s)** since last run · 3 total in last 1h
 
-### [Data Analyst](https://www.linkedin.com/jobs/view/4502837395/) — Netrolynx AI
+### [Senior Data Science Consultant – Marketing Effectiveness](https://www.linkedin.com/jobs/view/4504541425/) — Goodrecruiter
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-20
+
+### [Senior Manager Marketing Effectiveness & Data Science ( Consulting Firm)](https://www.linkedin.com/jobs/view/4504538484/) — Goodrecruiter
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-20
+
+### [LIFE SCIENCES EXECUTIVE ADVISORY BOARD MEMBER – BRAIN HEALTH AND AGING](https://www.linkedin.com/jobs/view/4464851763/) — Artificial Intelligence Medical Services, Inc.
 - 📍 **Location:** United States
 - 🕒 **Posted:** 2026-12-20
