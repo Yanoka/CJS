@@ -1,192 +1,111 @@
 # 🔥 LinkedIn — Yanoka Job Radar Roles
-*Last updated: 2026-12-22 02:15 UTC*
+*Last updated: 2026-12-22 06:56 UTC*
 
-**41 new role(s)** since last run · 41 total in last 1h
+**24 new role(s)** since last run · 24 total in last 1h
 
-### [Research Associate - SOM Oncology Program](https://www.linkedin.com/jobs/view/4504090544/) — University of Maryland, Baltimore (UMB)
-- 📍 **Location:** Maryland, United States
-- 🕒 **Posted:** 2026-12-22
-
-### [Automation Technician: 12hr Rotating Day Shift](https://www.linkedin.com/jobs/view/4505107902/) — ITW Medical
-- 📍 **Location:** Washington, NC
-- 🕒 **Posted:** 2026-12-22
-
-### [Assistant Laboratory Technician](https://www.linkedin.com/jobs/view/4505126141/) — Hadrian Biodefense
-- 📍 **Location:** Emeryville, CA
-- 💰 **Salary:** $28.00/hr - $34.00/hr
-- 🕒 **Posted:** 2026-12-22
-
-### [Laboratory Technician](https://www.linkedin.com/jobs/view/4504097244/) — Insight Global
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Senior CAD/EDA Engineer](https://www.linkedin.com/jobs/view/4502198861/) — Tucker Parker Smith Group (TPS Group)
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $75.00/hr - $85.00/hr
-- 🕒 **Posted:** 2026-12-22
-
-### [Data/AI engineer, Python](https://www.linkedin.com/jobs/view/4505131003/) — Luxoft
-- 📍 **Location:** Irvine, CA
-- 💰 **Salary:** $110,000.00/yr - $140,000.00/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Data Analyst II](https://www.linkedin.com/jobs/view/4505134167/) — Chapa-De Indian Health
-- 📍 **Location:** Auburn, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [CAD Technician II - REVIT](https://www.linkedin.com/jobs/view/4497294531/) — Allied Universal
-- 📍 **Location:** Livermore, CA
-- 💰 **Salary:** $35.00/hr - $45.00/hr
-- 🕒 **Posted:** 2026-12-22
-
-### [CAD Technician II](https://www.linkedin.com/jobs/view/4488459862/) — Allied Universal
-- 📍 **Location:** City of Industry, CA
-- 💰 **Salary:** $30.00/hr - $40.00/hr
-- 🕒 **Posted:** 2026-12-22
-
-### [Water/Wastewater - Mid-Level Civil Engineer](https://www.linkedin.com/jobs/view/4486972102/) — BENEN (Bennett Engineering Services Inc)
-- 📍 **Location:** Roseville, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Research Assistant - Process Development](https://www.linkedin.com/jobs/view/4504409053/) — Randstad USA
-- 📍 **Location:** Carlsbad, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [AI Trainer – U.S. Real Estate Legal Expertise](https://www.linkedin.com/jobs/view/4503133210/) — Mission.dev
+### [Remote Biology Expert (PhD)](https://www.linkedin.com/jobs/view/4504411361/) — Turing
 - 📍 **Location:** United States
-- 💰 **Salary:** $8.00/hr - $10.00/hr
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [L1 Generative AI Engineer (Python)](https://www.linkedin.com/jobs/view/4502555777/) — BeaconFire Inc.
-- 📍 **Location:** Florida, United States
-- 💰 **Salary:** $62,000.00/yr - $80,000.00/yr
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Data Science Engineer](https://www.linkedin.com/jobs/view/4504898466/) — Entravision
-- 📍 **Location:** New York, United States
-- 💰 **Salary:** $220,000.00 - $240,000.00
-- 🕒 **Posted:** 2026-12-21
-
-### [Data Science Intern, Guest & Host (PhD)](https://www.linkedin.com/jobs/view/4504894516/) — Airbnb
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [L1 Generative AI Engineer (Python)](https://www.linkedin.com/jobs/view/4502567427/) — BeaconFire Inc.
-- 📍 **Location:** Georgia, United States
-- 💰 **Salary:** $62,000.00/yr - $80,000.00/yr
-- 🕒 **Posted:** 2026-12-21
-
-### [Applied AI Architect, Healthcare & Life Sciences](https://www.linkedin.com/jobs/view/4504088027/) — Anthropic
-- 📍 **Location:** Washington DC-Baltimore Area
-- 💰 **Salary:** $240,000—$315,000 USD
-- 🕒 **Posted:** 2026-12-21
-
-### [Applied AI Architect, Healthcare & Life Sciences](https://www.linkedin.com/jobs/view/4504079379/) — Anthropic
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $240,000—$315,000 USD
-- 🕒 **Posted:** 2026-12-21
-
-### [L1 Generative AI Engineer (Python)](https://www.linkedin.com/jobs/view/4502552875/) — BeaconFire Inc.
-- 📍 **Location:** Illinois, United States
-- 💰 **Salary:** $62,000.00/yr - $80,000.00/yr
-- 🕒 **Posted:** 2026-12-21
-
-### [L1 Generative AI Engineer (Python)](https://www.linkedin.com/jobs/view/4502562504/) — BeaconFire Inc.
-- 📍 **Location:** Texas, United States
-- 💰 **Salary:** $62,000.00/yr - $80,000.00/yr
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Civil Engineering Technician](https://www.linkedin.com/jobs/view/4504072757/) — EDZ Systems
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-21
-
-### [L1 Generative AI Engineer (Python)](https://www.linkedin.com/jobs/view/4502550958/) — BeaconFire Inc.
-- 📍 **Location:** New Jersey, United States
-- 💰 **Salary:** $62,000.00/yr - $80,000.00/yr
-- 🕒 **Posted:** 2026-12-21
-
-### [Cybersecurity AI Trainer, $125–$150/hour](https://www.linkedin.com/jobs/view/4494725928/) — LinkedIn
-- 📍 **Location:** United States
-- 💰 **Salary:** $125.00/hr - $150.00/hr
-- 🕒 **Posted:** 2026-12-21
-
-### [Laboratory Technician II](https://www.linkedin.com/jobs/view/4500758999/) — Contra Costa County
-- 📍 **Location:** Martinez, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Technical Laboratory Assistant](https://www.linkedin.com/jobs/view/4503133403/) — OhioHealth
-- 📍 **Location:** Dublin, OH
-- 💰 **Salary:** $19.50 - $22.17 Per hour
-- 🕒 **Posted:** 2026-12-21
-
-### [Research Associate, In Vivo Pharmacology](https://www.linkedin.com/jobs/view/4503139278/) — Beacon Hill
-- 📍 **Location:** South San Francisco, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Clinical Laboratory Scientist II](https://www.linkedin.com/jobs/view/4503132469/) — Natera
-- 📍 **Location:** San Carlos, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Quality Control Technician](https://www.linkedin.com/jobs/view/4458427991/) — DeLaval
-- 📍 **Location:** Kansas City, MO
-- 🕒 **Posted:** 2026-12-21
-
-### [Laboratory Assistant - Sample Receiving / PUSH Team](https://www.linkedin.com/jobs/view/4504092139/) — Onterris
-- 📍 **Location:** Orange, CA
-- 💰 **Salary:** $20.00 - $22.00
-- 🕒 **Posted:** 2026-12-21
-
-### [Laboratory Assistant (Animal Research)](https://www.linkedin.com/jobs/view/4504077722/) — NYU Langone Health
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-21
-
-### [Biorepository Laboratory Technician](https://www.linkedin.com/jobs/view/4505103808/) — Indiana University
-- 📍 **Location:** Indianapolis, IN
-- 💰 **Salary:** $39,811.20 to $44,000.00 per year
-- 🕒 **Posted:** 2026-12-21
-
-### [Certified Phlebotomy Technician Lab Assistant II](https://www.linkedin.com/jobs/view/4504087457/) — Sutter Health
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $34.55 to $48.36
-- 🕒 **Posted:** 2026-12-21
-
-### [Certified Phlebotomy Technician Lab Assistant II](https://www.linkedin.com/jobs/view/4504091376/) — Sutter Health
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $34.55 to $48.36
-- 🕒 **Posted:** 2026-12-21
-
-### [Research Associate, In Vivo Pharmacology](https://www.linkedin.com/jobs/view/4505123135/) — Yoh, A Day & Zimmermann Company
-- 📍 **Location:** South San Francisco, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Research Associate](https://www.linkedin.com/jobs/view/4504087402/) — Gilead Sciences
+### [Remote Biology Expert (PhD)](https://www.linkedin.com/jobs/view/4504422063/) — Turing
 - 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $83,980.00 - $108,680.00
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Research Assistant I - Clinical Research](https://www.linkedin.com/jobs/view/4503141174/) — CenExel
-- 📍 **Location:** Bellflower, CA
-- 💰 **Salary:** $20.00 - $21.50
-- 🕒 **Posted:** 2026-12-21
+### [Remote Biology Expert (PhD)](https://www.linkedin.com/jobs/view/4504410460/) — Turing
+- 📍 **Location:** New York, United States
+- 🕒 **Posted:** 2026-12-22
 
-### [Scientist, Atomic Force Microscopy (AFM)/ Nanoindentation](https://www.linkedin.com/jobs/view/4505109544/) — Eurofins | EAG Laboratories
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Electronics Lab Technician](https://www.linkedin.com/jobs/view/4503145078/) — eTeam
-- 📍 **Location:** Irvine, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Research Assistant II, General Internal Medicine (part time)](https://www.linkedin.com/jobs/view/4503792546/) — Boston Medical Center (BMC)
+### [Principal Python Engineer — ML Infrastructure](https://www.linkedin.com/jobs/view/4505126930/) — Alignerr
 - 📍 **Location:** United States
-- 💰 **Salary:** $18.27- $25.72
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $50.00/hr - $75.00/hr
+- 🕒 **Posted:** 2026-12-22
 
-### [Principal – Program Manager, Manufacturing Network Productivity Transformation- Life Sciences, Infosys Consulting](https://www.linkedin.com/jobs/view/4503128809/) — Infosys
+### [Principal Python Engineer — ML Infrastructure](https://www.linkedin.com/jobs/view/4505139351/) — Alignerr
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $50.00/hr - $75.00/hr
+- 🕒 **Posted:** 2026-12-22
 
-### [Clinical Data Analyst III, Surgery Center](https://www.linkedin.com/jobs/view/4504073971/) — Sutter Health
-- 📍 **Location:** Fremont, CA
-- 💰 **Salary:** $53.65 to $80.48
-- 🕒 **Posted:** 2026-12-21
+### [Sr Backend Software Engineer, Command & Control (Python)](https://www.linkedin.com/jobs/view/4505131998/) — Quindar
+- 📍 **Location:** Los Angeles, CA
+- 💰 **Salary:** $155,000.00/yr - $190,000.00/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [DevSecOps / Python Engineer](https://www.linkedin.com/jobs/view/4504401912/) — Edgewater Federal Solutions, Inc.
+- 📍 **Location:** United States
+- 🕒 **Posted:** 2026-12-22
+
+### [Military Intelligence & Surveillance Expert - Russian Speaking](https://www.linkedin.com/jobs/view/4505140599/) — Crewlia
+- 📍 **Location:** United States
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Clinical Research Associate (CRA) - Southern California](https://www.linkedin.com/jobs/view/4504402775/) — MapLight Therapeutics, Inc.
+- 📍 **Location:** Southern Hills, CA
+- 💰 **Salary:** $145,000—$160,000 USD
+- 🕒 **Posted:** 2026-12-22
+
+### [Behavioral Health Coordinator (Bilingual Russian/Ukrainian/Farsi/Dari/Urdu preferred)](https://www.linkedin.com/jobs/view/4505141564/) — Elica Health Centers
+- 📍 **Location:** Sacramento, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Clinical Laboratory Scientist I/II](https://www.linkedin.com/jobs/view/4505144461/) — County of Ventura
+- 📍 **Location:** Ventura County, CA
+- 💰 **Salary:** $43.55 - $55.94 hourly
+- 🕒 **Posted:** 2026-12-22
+
+### [Microbiology Clinical Laboratory Supervisor - Hospital](https://www.linkedin.com/jobs/view/4505144464/) — County of Ventura
+- 📍 **Location:** Santa Paula, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [2027 Summer Intern - Center for Advanced Light Microscopy, Research Pathology](https://www.linkedin.com/jobs/view/4505132802/) — Genentech
+- 📍 **Location:** South San Francisco, CA
+- 💰 **Salary:** $41.00 - $47.00 per hour
+- 🕒 **Posted:** 2026-12-22
+
+### [Specimen Processor](https://www.linkedin.com/jobs/view/4504889873/) — Actalent
+- 📍 **Location:** Indianapolis, IN
+- 💰 **Salary:** $19.00/hr - $20.00/hr
+- 🕒 **Posted:** 2026-12-22
+
+### [Sr Clinical Data Analyst - Remote US](https://www.linkedin.com/jobs/view/4505146557/) — Sarah Cannon Research Institute
+- 📍 **Location:** Tennessee, United States
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Research Technician - Sippy Lab](https://www.linkedin.com/jobs/view/4504421437/) — NYU Langone Health
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $53,294.21 - $84,000.00 Annually
+- 🕒 **Posted:** 2026-12-22
+
+### [Research Associate](https://www.linkedin.com/jobs/view/4504427088/) — NYU Langone Health
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-22
+
+### [(CW) Research Assistant II ( Contract)](https://www.linkedin.com/jobs/view/4505139918/) — BioSpace
+- 📍 **Location:** San Rafael, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [(CW) Lab Assistant (Sample & Records Coordinator, Research and Early Development, Lab Operations)](https://www.linkedin.com/jobs/view/4505140896/) — BioSpace
+- 📍 **Location:** San Rafael, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Hospital Lab Technician 1](https://www.linkedin.com/jobs/view/4505119226/) — UCSF Health
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Certified Phlebotomy Technician Lab Assistant II](https://www.linkedin.com/jobs/view/4504434017/) — Sutter Health
+- 📍 **Location:** Dublin, CA
+- 💰 **Salary:** $34.55 to $48.36
+- 🕒 **Posted:** 2026-12-22
+
+### [Research Assistant I - Torrey Pines - Grant Funded](https://www.linkedin.com/jobs/view/4504425312/) — Scripps Health
+- 📍 **Location:** La Jolla, CA
+- 💰 **Salary:** $26.98-$35.01/hour
+- 🕒 **Posted:** 2026-12-22
+
+### [R&D Technician (Jr. Manufacturing Engineer)](https://www.linkedin.com/jobs/view/4505149830/) — SoloPoint Solutions
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $45.00/hr - $50.00/hr
+- 🕒 **Posted:** 2026-12-22
+
+### [Al Ashley Fellowship - Life Science Research Professional 1](https://www.linkedin.com/jobs/view/4504422651/) — SLAC National Accelerator Laboratory
+- 📍 **Location:** Menlo Park, CA
+- 🕒 **Posted:** 2026-12-22
