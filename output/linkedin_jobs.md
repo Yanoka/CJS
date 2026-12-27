@@ -1,21 +1,22 @@
 # 🔥 LinkedIn — Yanoka Job Radar Roles
-*Last updated: 2026-12-27 00:51 UTC*
+*Last updated: 2026-12-27 07:24 UTC*
 
-**4 new role(s)** since last run · 4 total in last 1h
+**4 new role(s)** since last run · 5 total in last 1h
 
-### [Program Officer - Life Sciences and Biotechnology Program](https://www.linkedin.com/jobs/view/4485648321/) — The National Academies of Sciences, Engineering, and Medicine
-- 📍 **Location:** Washington, DC
-- 💰 **Salary:** $92,040 - $115,040
-- 🕒 **Posted:** 2026-12-27
-
-### [Civil Engineer Consultant](https://www.linkedin.com/jobs/view/4504721189/) — Aligned Labs
+### [Data Science & Analytics Engineering Intern](https://www.linkedin.com/jobs/view/4505297953/) — Techside News
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-27
 
-### [Research Assistant - AUNE PsyD - K. Russell [Work Study]](https://www.linkedin.com/jobs/view/4504705790/) — Graduate School of Leadership and Change | Antioch University
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
+### [Research Scientist, Life Sciences (Large Molecules, Process Development)](https://www.linkedin.com/jobs/view/4505518116/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $300,000 - $320,000 USD
+- 🕒 **Posted:** 2026-12-27
 
-### [Insurance Program Operations & Data Analyst](https://www.linkedin.com/jobs/view/4506626292/) — Navigate Search
-- 📍 **Location:** Orange County, CA
-- 🕒 **Posted:** 2026-12-26
+### [Python Scripting Engineer - Remote](https://www.linkedin.com/jobs/view/4506627673/) — Torentify
+- 📍 **Location:** United States
+- 🕒 **Posted:** 2026-12-27
+
+### [Life Sciences Applications Pre-Sales Principal Solution Consultant](https://www.linkedin.com/jobs/view/4505509630/) — Archer
+- 📍 **Location:** United States
+- 💰 **Salary:** $109,400.00/yr - $187,000.00/yr
+- 🕒 **Posted:** 2026-12-27
