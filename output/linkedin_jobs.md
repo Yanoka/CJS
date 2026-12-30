@@ -1,85 +1,85 @@
 # 🔥 LinkedIn — Yanoka Job Radar Roles
-*Last updated: 2026-12-29 08:53 UTC*
+*Last updated: 2026-12-30 02:12 UTC*
 
-**20 new role(s)** since last run · 20 total in last 1h
+**18 new role(s)** since last run · 18 total in last 1h
 
-### [Sustainment Data Science & Analysis Support](https://www.linkedin.com/jobs/view/4505052843/) — JSL Technologies, Inc.
-- 📍 **Location:** San Diego, CA
+### [Research Associate, Vitrification and Rewarming](https://www.linkedin.com/jobs/view/4506282342/) — Crosslinked
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $81k – $93k
+- 🕒 **Posted:** 2026-12-30
+
+### [Travel Clinical Lab Assistant - $1,341 per week](https://www.linkedin.com/jobs/view/4507326437/) — Uniti Med
+- 📍 **Location:** Berkeley, CA
+- 🕒 **Posted:** 2026-12-30
+
+### [Travel Clinical Lab Scientist (CLS) - $2,499 per week](https://www.linkedin.com/jobs/view/4507324532/) — Triage Staffing | Healthcare Staffing
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-30
+
+### [Senior Clinical Laboratory Technologist, CF-CCHCS Region II Office (R2)](https://www.linkedin.com/jobs/view/4507333305/) — California Correctional Health Care Services
+- 📍 **Location:** Fresno, CA
+- 💰 **Salary:** $6,058.00/mo - $8,740.00/mo
+- 🕒 **Posted:** 2026-12-30
+
+### [Data Analyst](https://www.linkedin.com/jobs/view/4505328272/) — Mobility Global
+- 📍 **Location:** California, United States
+- 💰 **Salary:** $41,990 to $52,030
+- 🕒 **Posted:** 2026-12-30
+
+### [AI Research Associate](https://www.linkedin.com/jobs/view/4506248579/) — Balyasny Asset Management L.P.
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-29
 
-### [Statistical Scientist, Life Sciences (PhD)](https://www.linkedin.com/jobs/view/4505832464/) — Cobalt
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-29
-
-### [Sustainment Data Science & Analysis Support](https://www.linkedin.com/jobs/view/4505062421/) — JSL Technologies, Inc.
-- 📍 **Location:** Port Hueneme, CA
-- 💰 **Salary:** $75,000.00/yr - $100,000.00/yr
-- 🕒 **Posted:** 2026-12-29
-
-### [AI Data Analyst](https://www.linkedin.com/jobs/view/4507009739/) — Navokaar
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-29
-
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4505856272/) — Turing
+### [Data Analyst - Direct Hire Only, no C2C](https://www.linkedin.com/jobs/view/4127979310/) — Pistevo Decision
 - 📍 **Location:** Washington DC-Baltimore Area
 - 🕒 **Posted:** 2026-12-29
 
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4505845666/) — Turing
-- 📍 **Location:** Austin, Texas Metropolitan Area
+### [Modeling, Simulation and Data Science Lead](https://www.linkedin.com/jobs/view/4503835898/) — The Aerospace Corporation
+- 📍 **Location:** Colorado Springs, CO
+- 💰 **Salary:** $176,400.00 - $264,600.00
 - 🕒 **Posted:** 2026-12-29
 
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4505852533/) — Turing
-- 📍 **Location:** San Francisco Bay Area
+### [Python Software Engineer - CI/CD Data Applications](https://www.linkedin.com/jobs/view/4506261202/) — MORI Associates
+- 📍 **Location:** United States
+- 💰 **Salary:** $100K to $115K
 - 🕒 **Posted:** 2026-12-29
 
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4505859176/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-29
-
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4505852535/) — Turing
+### [Backend Engineer (Python, AI)](https://www.linkedin.com/jobs/view/4505878497/) — Superworq
 - 📍 **Location:** United States
 - 🕒 **Posted:** 2026-12-29
 
-### [Data Analyst](https://www.linkedin.com/jobs/view/4505858082/) — Archer
+### [Lab Assistant](https://www.linkedin.com/jobs/view/4507309276/) — Tahoe Forest Health System
+- 📍 **Location:** Truckee, CA
+- 🕒 **Posted:** 2026-12-29
+
+### [Manufacturing Associate II - Swing Shift Mon-Fri (1pm-9:30pm) *PC 1648](https://www.linkedin.com/jobs/view/4506265150/) — Miltenyi Biotec
+- 📍 **Location:** San Jose, CA
+- 💰 **Salary:** $28.70 - $33.77/hour
+- 🕒 **Posted:** 2026-12-29
+
+### [Manufacturing Associate II - Swing Shift Mon-Fri (1pm-9:30pm) *PC 1649](https://www.linkedin.com/jobs/view/4506251781/) — Miltenyi Biotec
+- 📍 **Location:** San Jose, CA
+- 💰 **Salary:** $28.70 - $33.77/hour
+- 🕒 **Posted:** 2026-12-29
+
+### [Quality Control Technician](https://www.linkedin.com/jobs/view/4507092861/) — Actalent
+- 📍 **Location:** Fremont, CA
+- 💰 **Salary:** $30.00/hr - $35.00/hr
+- 🕒 **Posted:** 2026-12-29
+
+### [Laboratory Assistant I - Central Processing](https://www.linkedin.com/jobs/view/4505328202/) — Indiana University Health
+- 📍 **Location:** Indianapolis, IN
+- 🕒 **Posted:** 2026-12-29
+
+### [Laboratory Assistant II - Sendout Testing](https://www.linkedin.com/jobs/view/4505313880/) — Indiana University Health
+- 📍 **Location:** Indianapolis, IN
+- 🕒 **Posted:** 2026-12-29
+
+### [Clinical Laboratory Scientist (CLS II)](https://www.linkedin.com/jobs/view/4506260351/) — Desert Valley Hospital & Medical Group
+- 📍 **Location:** Victorville, CA
+- 💰 **Salary:** $45.68/hr - $61.47/hr
+- 🕒 **Posted:** 2026-12-29
+
+### [Research Associate – Psychology, Domestic Violence & AI](https://www.linkedin.com/jobs/view/4506249965/) — Hilde B Foundation
 - 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-29
-
-### [Remote Senior Python Engineer](https://www.linkedin.com/jobs/view/4505844704/) — Turing
-- 📍 **Location:** Austin, Texas Metropolitan Area
-- 🕒 **Posted:** 2026-12-29
-
-### [Data Analyst](https://www.linkedin.com/jobs/view/4507009741/) — Navokaar
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-29
-
-### [Remote Senior Python Engineer](https://www.linkedin.com/jobs/view/4505842857/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-29
-
-### [Remote Senior Python Engineer](https://www.linkedin.com/jobs/view/4505845696/) — Turing
-- 📍 **Location:** New York, United States
-- 🕒 **Posted:** 2026-12-29
-
-### [Higher Education Professional, AI Expert](https://www.linkedin.com/jobs/view/4505841958/) — Jobgether
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-29
-
-### [Data Analyst II](https://www.linkedin.com/jobs/view/4507002927/) — Navokaar
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-29
-
-### [Remote Biology Expert (PhD)](https://www.linkedin.com/jobs/view/4505847692/) — Turing
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-29
-
-### [Remote Biology Expert (PhD)](https://www.linkedin.com/jobs/view/4505840973/) — Turing
-- 📍 **Location:** New York, United States
-- 🕒 **Posted:** 2026-12-29
-
-### [Remote Biology Expert (PhD)](https://www.linkedin.com/jobs/view/4505850627/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-29
-
-### [Data Science Intern — Spring 2027](https://www.linkedin.com/jobs/view/4505569120/) — Complication
-- 📍 **Location:** Berkeley, CA
 - 🕒 **Posted:** 2026-12-29
