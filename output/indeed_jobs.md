@@ -1,106 +1,70 @@
 # 🟦 Indeed — Yanoka Job Radar Roles
-*Last updated: 2026-12-31 09:53 UTC*
+*Last updated: 2027-01-01 10:19 UTC*
 
-**15 new role(s)** since last run · 15 total in last 24h
+**10 new role(s)** since last run · 10 total in last 24h
 
-### [Full Time Python, Data Science & Math Teacher](https://www.indeed.com/viewjob?jk=4c784198f9e243ff) — AlphaStar Academy
-- 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $90k–$105k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Senior Data Analyst](https://www.indeed.com/viewjob?jk=b3c53d2390c77ed8) — Windfall
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $120k–$140k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-31
-
-### [Lab Technician](https://www.indeed.com/viewjob?jk=47ea2e1d4fcce79e) — Precision CastParts
-- 📍 **Location:** North Hollywood, CA, USA
-- 💰 **Salary:** $23.75–$30/hr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-31
-
-### [Research Associate I - R&D](https://www.indeed.com/viewjob?jk=fbc321ba54229771) — Labcorp
-- 📍 **Location:** Calabasas Hills, CA, USA
-- 💰 **Salary:** $65k–$85k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-31
-
-### [Certified Phlebotomy Technician (CPT) Laboratory Assistant II](https://www.indeed.com/viewjob?jk=66f88efa03a93089) — Sutter Health
-- 📍 **Location:** Elk Grove, CA, USA
-- 💰 **Salary:** $32.18–$45.04/hr
+### [Histology Laboratory Technician: Pre-Medical, Pre-Physican Assisant](https://www.indeed.com/viewjob?jk=5e749f3a3aeb4b24) — MohsPros, Inc
+- 📍 **Location:** Walnut Creek, CA, USA
+- 💰 **Salary:** $25/hr
 - **Work mode:** On-site
 - **Job type:** parttime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
 
-### [Hospital Lab Technician 2 - Part Time](https://www.indeed.com/viewjob?jk=3e54da5f7c63077c) — UCSF Health
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $48.22–$60.19/hr
+### [Dental Lab Technician, Removables Polisher](https://www.indeed.com/viewjob?jk=2d6075db1ca53a1c) — National Dentex
+- 📍 **Location:** Santa Ana, CA, USA
+- 💰 **Salary:** $18/hr
 - **Work mode:** On-site
-- **Job type:** parttime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
 
-### [Lab Technician](https://www.indeed.com/viewjob?jk=09a81932819c1db9) — Certified Group
-- 📍 **Location:** Burbank, CA, USA
-- 💰 **Salary:** $23–$25/hr
+### [Lab Assistant - Phlebotomy Technician](https://www.indeed.com/viewjob?jk=f1354241ccd96f28) — Barlow Respiratory Hospital
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $21.96–$28.21/hr
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-30
+- **Job type:** parttime, fulltime, perdiem
+- 🕒 **Posted:** 2026-12-31
 
-### [Senior R&D Technician](https://www.indeed.com/viewjob?jk=12f13e550925fb7f) — Cramer Fish Sciences
-- 📍 **Location:** West Sacramento, CA, USA
-- 💰 **Salary:** $24.84–$28.20/hr
+### [Laboratory Technician - Quality Control](https://www.indeed.com/viewjob?jk=76faa96107042514) — NAMSA
+- 📍 **Location:** Irvine, CA, USA
+- 💰 **Salary:** $15.24–$29.57/hr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
 
-### [Specimen Processor I](https://www.indeed.com/viewjob?jk=4781f77e23dcefa6) — Veracyte, Inc.
-- 📍 **Location:** South San Francisco, CA, USA
-- 💰 **Salary:** $25–$27/hr
+### [Accessioning Technician I (Temp), Tues-Sat Days](https://www.indeed.com/viewjob?jk=340b563ffd55d76d) — NeoGenomics
+- 📍 **Location:** Aliso Viejo, CA, USA
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-30
+- **Job type:** temporary, fulltime
+- 🕒 **Posted:** 2027-01-01
 
-### [CLINICAL LAB SCIENTIST](https://www.indeed.com/viewjob?jk=c4d3fcbe80121d73) — COLUSA MEDICAL CENTER
-- 📍 **Location:** Colusa, CA, USA
+### [Laboratory Assistant II](https://www.indeed.com/viewjob?jk=8c626efaddcdcf68) — Kaiser Permanente
+- 📍 **Location:** Walnut Creek, CA, USA
+- 💰 **Salary:** $41.78–$43.96/hr
 - **Work mode:** On-site
-- **Job type:** parttime, perdiem
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
 
-### [Laboratory Assistant, Clinical Laboratory (Per Diem, Day Shift)](https://www.indeed.com/viewjob?jk=b6a374c0f19d0a92) — Adventist Health
-- 📍 **Location:** Delano, CA, USA
+### [Laboratory Assistant, Clinical Laboratory - Specialty Bakersfield (Per Diem, Variable Shift)](https://www.indeed.com/viewjob?jk=e44ddf48f072dd0f) — Adventist Health
+- 📍 **Location:** Bakersfield, CA, USA
 - 💰 **Salary:** $25–$30.45/hr
 - **Work mode:** On-site
 - **Job type:** perdiem
 - 🕒 **Posted:** 2026-12-31
 
-### [Laboratory Assistant, Clinical Laboratory (Per Diem, Variable Shift)](https://www.indeed.com/viewjob?jk=910c6408066822cd) — Adventist Health
-- 📍 **Location:** Delano, CA, USA
-- 💰 **Salary:** $25–$30.45/hr
+### [Research Associate II](https://www.indeed.com/viewjob?jk=dcf3a0d6d12e0e2b) — Charles River Laboratories
+- 📍 **Location:** South San Francisco, CA, USA
+- 💰 **Salary:** $32–$47/hr
 - **Work mode:** On-site
 - **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [IQC Technician](https://www.indeed.com/viewjob?jk=e0c47c520f378c48) — Nestlé USA
+- 📍 **Location:** Arvin, CA, USA
+- 💰 **Salary:** $29.50/hr
+- **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-31
 
-### [Clinical Laboratory Scientist (Per Diem, Day Shift)](https://www.indeed.com/viewjob?jk=c4e54d5804be6d2b) — Adventist Health
-- 📍 **Location:** Selma, CA, USA
-- 💰 **Salary:** $49.60–$68.03/hr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Laboratory Assistant II](https://www.indeed.com/viewjob?jk=7bfb545e30a4d123) — Kaiser Permanente
-- 📍 **Location:** Montebello, CA, USA
-- 💰 **Salary:** $34.09–$37.60/hr
-- **Work mode:** On-site
-- **Job type:** temporary, parttime
-- 🕒 **Posted:** 2026-12-31
-
-### [Clinical Research Associate/Coordinator I](https://www.indeed.com/viewjob?jk=7f6cfa6ffe9e0d77) — Buck Institute
-- 📍 **Location:** Novato, CA, USA
-- 💰 **Salary:** $25–$30/hr
+### [Quality Control Technician](https://www.indeed.com/viewjob?jk=dad0a18ec513e693) — All Weather Architectural Aluminum
+- 📍 **Location:** Vacaville, CA, USA
+- 💰 **Salary:** $22–$26/hr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-31
